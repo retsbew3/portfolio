@@ -7,12 +7,16 @@
  */
 window.PORTFOLIO_CONFIG = {
   videos: {
-    beforeAfter: "",
+    projectDemo: "",
+    before: "https://youtu.be/F5O9cNXPTFA",
+    after: "https://youtu.be/dtuMMzQ683o",
     codeReview: ""
   },
   // Optional WebVTT caption files for directly hosted video files.
   captions: {
-    beforeAfter: "",
+    projectDemo: "",
+    before: "",
+    after: "",
     codeReview: ""
   },
   projects: {

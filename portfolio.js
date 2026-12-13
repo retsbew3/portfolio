@@ -3,7 +3,9 @@
 (() => {
   const config = window.PORTFOLIO_CONFIG || {};
   const titles = {
-    beforeAfter: "OpenGL scene editor: before-and-after demonstration",
+    projectDemo: "Enhanced OpenGL scene editor: project demonstration",
+    before: "Smiley face before enhancement: original OpenGL project",
+    after: "Smiley face after enhancement: live scene editor",
     codeReview: "Original OpenGL code review"
   };
   const labels = {

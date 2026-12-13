@@ -53,8 +53,8 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.875rem}.footer-row{disp
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{header{background:white;color:var(--ink)}nav,.skip,.hero .link,.video-source{display:none}.hero{padding:1rem 0}.hero .lead,.hero .eyebrow{color:var(--ink)}main>section{padding:1.5rem 0}.card,.narrative h3{break-inside:avoid}a{color:var(--ink)}.wrap{max-width:none;padding:0}.video-frame{max-height:180px}.grid{display:block}.card{margin-bottom:1rem}}
 </style>
-<script src="portfolio-config.js" defer></script>
-<script src="portfolio.js" defer></script>
+<script src="portfolio-config.js?v=20261213-four-videos" defer></script>
+<script src="portfolio.js?v=20261213-four-videos" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.875rem}.footer-row{disp
 <div class="wrap">
 <nav aria-label="Main navigation">
 <a class="wordmark" href="#top">Sean Webster</a>
-<ul><li><a href="#about">Introduction</a></li><li><a href="#capstone">Capstone</a></li><li><a href="#enhancements">Enhancements</a></li><li><a href="#code-review">Code review</a></li><li><a href="#downloads">Files</a></li><li><a href="https://github.com/retsbew3">GitHub</a></li></ul>
+<ul><li><a href="#about">Introduction</a></li><li><a href="#capstone">Capstone</a></li><li><a href="#project-demo">Demos</a></li><li><a href="#enhancements">Enhancements</a></li><li><a href="#code-review">Code review</a></li><li><a href="#downloads">Files</a></li><li><a href="https://github.com/retsbew3">GitHub</a></li></ul>
 </nav>
 <div class="hero">
 <p class="eyebrow">Computer science · Systems administration</p>
@@ -123,14 +123,29 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.875rem}.footer-row{disp
 <article class="card"><h3><a href="#databases">Databases</a></h3><p>Relational scene storage, parameterized statements, transactions, and validation preserve saved arrangements and active work.</p></article>
 </div>
 </section>
+<section id="project-demo" aria-labelledby="project-demo-title">
+<p class="eyebrow">The completed editor</p>
+<h2 id="project-demo-title">Project demo</h2>
+<p class="intro">A walkthrough of the enhanced scene editor and its editing workflow.</p>
+<figure class="review-figure">
+<div class="video-frame" data-video="projectDemo"><div class="video-placeholder"><strong>Scene editor project demo</strong><p>Project demo video · Link to be added</p></div></div>
+<figcaption><p>A demonstration of the completed application, separate from the smiley face comparison and original code review.</p><p class="video-source" data-video-source="projectDemo" hidden></p></figcaption>
+</figure>
+</section>
 <section id="demonstration" aria-labelledby="demonstration-title">
 <p class="eyebrow">The workflow in practice</p>
-<h2 id="demonstration-title">Before and after</h2>
-<p class="intro">Compare the original process of arranging shapes through code with the editor's live controls, selection, grouping, and scene persistence.</p>
-<figure class="review-figure">
-<div class="video-frame" data-video="beforeAfter"><div class="video-placeholder"><strong>From the original scene to the editor</strong><p>Before-and-after demonstration · Video to be added</p></div></div>
-<figcaption><h3>From source edits to live scene editing</h3><p>The demonstration compares adding and positioning shapes through source-code changes with creating, manipulating, grouping, and saving objects in the enhanced editor.</p><p class="video-source" data-video-source="beforeAfter" hidden></p></figcaption>
+<h2 id="demonstration-title">Smiley face: before and after</h2>
+<p class="intro">The same smiley face task shows the change from editing source code to working with live scene controls. Watch either demonstration below.</p>
+<div class="media-grid">
+<figure>
+<div class="video-frame" data-video="before"><div class="video-placeholder"><strong>Smiley face before enhancement</strong><p>Original project demonstration</p><p><a href="https://youtu.be/F5O9cNXPTFA">Watch the before demonstration on YouTube</a></p></div></div>
+<figcaption><h3>Before enhancement</h3><p>Building the smiley face in the original project through source-code edits and rebuilds.</p><p class="video-source" data-video-source="before" hidden></p></figcaption>
 </figure>
+<figure>
+<div class="video-frame" data-video="after"><div class="video-placeholder"><strong>Smiley face after enhancement</strong><p>Enhanced editor demonstration</p><p><a href="https://youtu.be/dtuMMzQ683o">Watch the after demonstration on YouTube</a></p></div></div>
+<figcaption><h3>After enhancement</h3><p>Building the smiley face with the enhanced editor's live controls.</p><p class="video-source" data-video-source="after" hidden></p></figcaption>
+</figure>
+</div>
 </section>
 <section id="enhancements" aria-labelledby="enhancements-title">
 <p class="eyebrow">Design decisions and reflection</p>
