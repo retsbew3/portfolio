@@ -3,107 +3,222 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Sean Webster's professional portfolio of computer science coursework, secure software development, and a CS-499 OpenGL Scene Editor capstone.">
+<meta name="description" content="Sean Webster's professional portfolio: systems administration, secure software development, and the transformation of an OpenGL desk scene into an interactive editor.">
+<meta name="theme-color" content="#10283b">
 <title>Sean Webster | Professional Portfolio</title>
 <style>
-:root{--ink:#152536;--muted:#536172;--navy:#10283b;--paper:#f5f7f8;--line:#dce3e8;--accent:#e8b65c}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:2rem}
-body{margin:0;font:17px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
-a{color:#175a84;text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
-a:focus-visible{outline:3px solid #b57c17;outline-offset:5px}
+:root{--ink:#152536;--muted:#536172;--navy:#10283b;--paper:#f5f7f8;--line:#dce3e8;--accent:#e8b65c;--link:#175a84}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
+body{margin:0;font:17px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+a{color:var(--link);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #b57c17;outline-offset:5px}
 .skip{position:absolute;top:-100px;left:1rem;padding:.6rem;background:white;z-index:10}.skip:focus{top:1rem}
-.wrap{max-width:1120px;margin:auto;padding:0 5%}
-header{background:var(--navy);color:white}
-nav{display:flex;justify-content:space-between;align-items:center;gap:2rem;padding:1.4rem 0;border-bottom:1px solid #ffffff25}
-.wordmark{font-weight:700;letter-spacing:.03em;color:white;text-decoration:none}
-nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:1.5rem;padding:0;margin:0}nav a{font-size:.9rem;color:#e7edf2}
-.hero{padding:4.5rem 0 5rem;max-width:850px}.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 1rem}
+.wrap{max-width:1120px;margin:auto;padding:0 5%}header{background:var(--navy);color:white}
+nav{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;padding:1.4rem 0;border-bottom:1px solid #ffffff25}
+.wordmark{font-weight:700;letter-spacing:.03em;color:white;text-decoration:none;white-space:nowrap}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;padding:0;margin:0}nav a{font-size:.9rem;color:#e7edf2}
+.hero{padding:4rem 0 4.5rem;max-width:850px}.eyebrow{font-size:.875rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
 .hero .eyebrow{color:var(--accent)}h1{font-size:clamp(2.8rem,7vw,4.9rem);line-height:1.05;letter-spacing:-.055em;margin:0 0 1.5rem;font-weight:750}
-.hero .lead{font-size:clamp(1.12rem,2.5vw,1.4rem);line-height:1.6;color:#d8e3eb;max-width:690px}
+.hero .lead{font-size:clamp(1.12rem,2.5vw,1.4rem);line-height:1.6;color:#d8e3eb;max-width:710px}
 .hero .link{display:inline-block;margin-top:1rem;color:white;border-bottom:2px solid var(--accent);text-decoration:none;padding-bottom:.3rem}
-main section{padding:4rem 0;border-bottom:1px solid var(--line)}
+main>section{padding:4rem 0;border-bottom:1px solid var(--line)}
 h2{font-size:clamp(1.7rem,4vw,2.25rem);letter-spacing:-.035em;line-height:1.2;margin:0 0 1.2rem}
-h3{line-height:1.3;margin:0 0 .65rem;font-size:1.15rem}p{margin:0 0 1rem}
-.intro{max-width:800px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;margin-top:1.7rem}
-.card{background:white;border:1px solid var(--line);border-radius:8px;padding:1.6rem}
+h3{line-height:1.35;margin:0 0 .7rem;font-size:1.2rem}h4{font-size:1rem;line-height:1.4;margin:1.7rem 0 .6rem}
+p{margin:0 0 1rem}.intro,.prose{max-width:76ch}.intro h3{margin-top:1.8rem}.intro h3:first-child{margin-top:0}
+.section-top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.document-link{font-size:.9rem;white-space:normal}.subtle{color:var(--muted);font-size:.94rem}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;margin-top:1.7rem}
+.card{background:white;border:1px solid var(--line);border-radius:8px;padding:1.5rem;min-width:0}
 .card p{color:var(--muted);font-size:.95rem}.card p:last-child{margin-bottom:0}
-.number{color:#42637a;font-size:.8rem;font-weight:700;letter-spacing:.1em;margin-bottom:1rem}
-.status{display:inline-block;background:#fff2d9;border:1px solid #d8b777;color:#644609;border-radius:4px;padding:.2rem .6rem;font-size:.78rem;font-weight:650;margin-bottom:1rem}
 .project{display:grid;grid-template-columns:1.3fr 1fr;gap:3rem;align-items:start;margin-top:1.5rem}
 .project aside{border-left:3px solid var(--accent);padding-left:1.4rem}.project aside p{font-size:.94rem;color:var(--muted)}
-.list{list-style:none;padding:0;margin:1.7rem 0 0}.list li{display:grid;grid-template-columns:95px 1fr;gap:1rem;padding:1.15rem 0;border-top:1px solid var(--line)}.list strong{font-size:.85rem;color:#42637a}
-.list p{margin:.3rem 0 0;color:var(--muted);font-size:.95rem}
-footer{padding:2rem 0 3rem;color:var(--muted);font-size:.85rem}.footer-row{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-@media(max-width:700px){nav{align-items:flex-start;flex-direction:column;gap:1rem}nav ul{gap:1rem}.hero{padding:3rem 0 3.5rem}.grid,.project{grid-template-columns:1fr}.project{gap:1.5rem}main section{padding:2.8rem 0}.list li{grid-template-columns:1fr;gap:.2rem}}
+.tag-list{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:1.3rem 0 0}.tag-list li{border:1px solid #c9d5de;background:#edf2f5;border-radius:4px;padding:.15rem .55rem;font-size:.875rem;color:#334f62}
+.media-grid,.resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin-top:1.8rem}
+figure{margin:0;min-width:0}.video-frame{aspect-ratio:16/9;display:grid;place-items:center;overflow:hidden;border:1px solid #c9d5de;border-radius:8px;background:#e9eff3}
+.video-placeholder{padding:1.5rem;text-align:center;max-width:28rem}.video-placeholder strong{display:block;font-size:1.15rem;margin-bottom:.4rem}.video-placeholder p{margin:0;color:#405565;font-size:.95rem}
+.video-frame iframe,.video-frame video{width:100%;height:100%;border:0;display:block;background:#10283b}.video-frame video{object-fit:contain}
+figcaption{padding-top:1rem}figcaption h3{margin-bottom:.4rem}figcaption p{font-size:.95rem;color:var(--muted)}
+.video-source{margin-top:.6rem}.review-figure{max-width:820px;margin-top:1.8rem}
+.narrative-nav{display:flex;flex-wrap:wrap;gap:.7rem 1.4rem;margin:1.5rem 0 2rem;padding:0;list-style:none}
+.narrative{padding:2.4rem 0;border-top:1px solid var(--line)}.narrative:last-child{padding-bottom:0}.narrative h3{font-size:1.5rem}.narrative .section-top{margin-bottom:1.3rem}
+.narrative .prose>h4:first-child{margin-top:0}
+.table-scroll{overflow-x:auto;margin-top:1.5rem}table{border-collapse:collapse;width:100%;background:white;font-size:.94rem}caption{text-align:left;margin-bottom:.75rem;font-weight:600}
+th,td{text-align:left;vertical-align:top;padding:.9rem 1rem;border-bottom:1px solid var(--line)}th{background:#e8eff4;font-weight:650}td:first-child{width:29%;font-weight:600}
+.resource-links{list-style:none;padding:0;margin:1.2rem 0 0}.resource-links li{margin:.6rem 0}.pending{color:var(--muted);font-size:.94rem}
+.download-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:1.8rem 0 0;padding:0;list-style:none}.download-list li{background:white;padding:1rem 1.2rem}.download-list small{display:block;color:var(--muted);font-size:.875rem;margin-top:.25rem}
+.list{list-style:none;padding:0;margin:1.7rem 0 0}.list li{display:grid;grid-template-columns:95px 1fr;gap:1rem;padding:1.15rem 0;border-top:1px solid var(--line)}.list strong{font-size:.875rem;color:#42637a}.list p{margin:.3rem 0 0;color:var(--muted);font-size:.95rem}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.875rem}.footer-row{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}.acknowledgment{margin-top:1rem;max-width:80ch;font-size:.875rem}
+[hidden]{display:none!important}
+@media(max-width:760px){nav{align-items:flex-start;flex-direction:column;gap:1rem}.hero{padding:3rem 0 3.5rem}.grid,.project,.media-grid,.resource-grid,.download-list{grid-template-columns:1fr}.project{gap:1.5rem}main>section{padding:2.8rem 0}.list li{grid-template-columns:1fr;gap:.2rem}.section-top{align-items:flex-start}.narrative{padding:2rem 0}th,td{padding:.7rem}.wrap{padding:0 6%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header{background:white;color:var(--ink)}nav,.skip,.hero .link,.video-source{display:none}.hero{padding:1rem 0}.hero .lead,.hero .eyebrow{color:var(--ink)}main>section{padding:1.5rem 0}.card,.narrative h3{break-inside:avoid}a{color:var(--ink)}.wrap{max-width:none;padding:0}.video-frame{max-height:180px}.grid{display:block}.card{margin-bottom:1rem}}
 </style>
+<script src="portfolio-config.js" defer></script>
+<script src="portfolio.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header>
+<header id="top">
 <div class="wrap">
 <nav aria-label="Main navigation">
 <a class="wordmark" href="#top">Sean Webster</a>
-<ul><li><a href="#about">About</a></li><li><a href="#capstone">CS-499</a></li><li><a href="#coursework">Coursework</a></li><li><a href="https://github.com/retsbew3">GitHub</a></li></ul>
+<ul><li><a href="#about">Introduction</a></li><li><a href="#capstone">Capstone</a></li><li><a href="#enhancements">Enhancements</a></li><li><a href="#code-review">Code review</a></li><li><a href="#downloads">Files</a></li><li><a href="https://github.com/retsbew3">GitHub</a></li></ul>
 </nav>
-<div class="hero" id="top">
+<div class="hero">
 <p class="eyebrow">Computer science · Systems administration</p>
 <h1>Sean Webster</h1>
-<p class="lead">Systems administrator pursuing a career in cybersecurity, with a focus on security, troubleshooting, and practical software development.</p>
-<a class="link" href="#capstone">Explore my capstone project &rarr;</a>
+<p class="lead">Systems administrator building on an infrastructure and cybersecurity background through practical software development.</p>
+<a class="link" href="#capstone">Explore my scene editor</a>
 </div>
 </div>
 </header>
 <main id="main" class="wrap">
 <section id="about" aria-labelledby="about-title">
 <p class="eyebrow">Professional introduction</p>
-<h2 id="about-title">About me</h2>
+<div class="section-top"><h2 id="about-title">Professional self-assessment</h2><a class="document-link" href="downloads/professional-self-assessment.docx" download>Download self-assessment (Word)</a></div>
 <div class="intro">
-<p>I began studying computer science at Southern New Hampshire University in October 2022 while serving in the U.S. Army. My coursework has strengthened the troubleshooting skills I use as a systems administrator and given me a foundation in software development.</p>
-<p>I am building toward a career in cybersecurity. Understanding how software is designed, how it handles data, and how it fails helps me approach problems with a security mindset. Outside work and school, I develop games as a hobby. In 2026, I submitted a game to my first game jam, and I want to continue creating and publishing my work.</p>
-<p>This portfolio brings together selected coursework and my CS-499 capstone. It will grow throughout the course as I complete enhancements, document verification results, and incorporate instructor feedback. My final professional self-assessment will be presented here with the completed portfolio.</p>
-</div>
-<div class="grid">
-<article class="card"><h3>Security</h3><p>Considering potential weaknesses, validating data, and designing software to handle errors safely.</p></article>
-<article class="card"><h3>Troubleshooting</h3><p>Breaking problems into smaller parts, investigating causes, and checking that a solution works.</p></article>
-<article class="card"><h3>Software development</h3><p>Turning ideas into working applications through clear design, iterative development, and testing.</p></article>
+<h3>Professional and Academic Growth</h3>
+<p>Throughout my Computer Science program at Southern New Hampshire University, I have expanded my technical abilities beyond my professional background in systems administration, networking, and cybersecurity. While my career has primarily focused on maintaining and securing technology, my education has given me a greater understanding of how that technology is designed and developed.</p>
+<p>Completing this degree has strengthened my problem-solving abilities, broadened my technical knowledge, and prepared me to approach challenges from both an infrastructure and software development perspective.</p>
+<h3>Collaboration and Communication</h3>
+<p>My professional experience and academic coursework have reinforced the importance of collaboration, documentation, and effective communication. Working with technical teams, leadership, and end users has taught me to adapt how I communicate based on my audience.</p>
+<p>My coursework further emphasized the importance of understanding requirements, considering stakeholder needs, and documenting design decisions so that solutions can be understood and maintained by others.</p>
+<h3>Software Design and Engineering</h3>
+<p>Throughout the program, I gained experience developing applications using several programming languages and development frameworks. In CS-320, I developed automated unit tests using Java and JUnit, strengthening my understanding of software reliability and quality assurance.</p>
+<p>In CS-465, I developed a full-stack travel application using MongoDB, Express, Angular, and Node.js. These projects helped me appreciate the importance of modular architecture, maintainability, testing, and separation of responsibilities.</p>
+<h3>Algorithms and Data Structures</h3>
+<p>In CS-300, I developed a C++ course advising application that utilized a binary search tree to organize, retrieve, and display course information. This project strengthened my understanding of how data structures and algorithms influence application efficiency and functionality.</p>
+<h3>Databases</h3>
+<p>My CS-340 coursework involved developing an interactive animal rescue dashboard using Python and MongoDB. This project demonstrated how database operations, application logic, and data visualization can work together to support organizational decision-making.</p>
+<h3>Security</h3>
+<p>Security has been a significant part of both my professional career and academic journey. In CS-405, I explored secure coding practices, vulnerability mitigation, encryption, input validation, and security policy development.</p>
+<p>These experiences reinforced my belief that security should be considered throughout the development lifecycle rather than treated as an afterthought.</p>
+<h3>Capstone Portfolio</h3>
+<p>My capstone brings these technical disciplines together through the transformation of a static C++ OpenGL scene into an interactive 3D scene editor. The project incorporates real-time object manipulation, object grouping, ray-based selection, and SQLite database persistence.</p>
+<p>I selected this artifact because of my personal interest in game development and world building. Developing the editor has given me a greater appreciation for the complexity of game engines and the tools developers rely on.</p>
+<p>The artifacts and narratives that follow demonstrate my growth throughout the program, my ability to integrate multiple computer science disciplines, and my commitment to continued professional and personal development.</p>
 </div>
 </section>
 <section id="capstone" aria-labelledby="capstone-title">
-<p class="eyebrow">CS-499 · Computer Science Capstone</p>
-<h2 id="capstone-title">OpenGL Scene Editor</h2>
-<span class="status">Planning stage</span>
+<p class="eyebrow">Computer Science Capstone</p>
+<h2 id="capstone-title">From a desk scene to a scene editor</h2>
 <div class="project">
 <div>
-<p>My capstone will extend the C++/OpenGL desk scene I completed for CS-330 in December 2025. The original application recreates objects from a photograph using geometric primitives, textures, lighting, and camera controls.</p>
-<p>Positioning objects by editing source code and rebuilding was tedious. I plan to add an editing panel so users can create shapes, select objects, and adjust their position, rotation, and scale while viewing the scene.</p>
-<p>The same original artifact will support all three enhancement categories below. The baseline remains preserved separately from the capstone development branch.</p>
+<p>The original C++/OpenGL application recreated a photograph of my desk with geometric shapes, textures, lighting, and a movable camera. Arranging an object required editing source code, rebuilding, and running the application again.</p>
+<p>The enhanced application supports adding shapes, selecting objects directly in the viewport, adjusting transforms, organizing groups, and saving named scenes with SQLite. The same artifact connects all three enhancement categories: software design and engineering, algorithms and data structures, and databases.</p>
+<p>The original scene remains the baseline for comparison. The narratives below explain the design decisions, what I learned, and the limitations of the completed editor.</p>
+<p><a href="#demonstration">See the before-and-after demonstrations</a> · <a href="#downloads">Explore the project files</a></p>
 </div>
-<aside aria-label="Capstone scope and progress">
-<h3>Planned minimum scope</h3>
-<p>Add basic shapes, select and edit objects, and save and restore scenes with SQLite.</p>
-<h3>Evidence as work progresses</h3>
-<p>The code-review video, original and enhanced artifacts, narratives, and verification results will be added as they are completed. The proposed enhancements are not yet presented as implemented features.</p>
+<aside aria-label="Project scope">
+<h3>Implemented features</h3>
+<p>Live transform controls, object and group selection, editable scene records, and named scene saves with validated loading.</p>
+<h3>Scope and limitations</h3>
+<p>Picking uses bounding boxes. Groups support translation; the desk and wall remain fixed. Saved scenes preserve editable object state rather than camera or lighting settings.</p>
 </aside>
 </div>
+<ul class="tag-list" aria-label="Project technologies"><li>C++</li><li>OpenGL</li><li>Dear ImGui</li><li>SQLite</li><li>GLFW</li><li>GLEW</li><li>GLM</li></ul>
 <div class="grid">
-<article class="card"><p class="number">01 / SOFTWARE DESIGN</p><h3>Object management and editing</h3><p>Introduce a reusable scene-object model and a panel for adding objects and editing their transforms.</p></article>
-<article class="card"><p class="number">02 / ALGORITHMS</p><h3>Object selection</h3><p>Implement click selection that identifies the nearest valid intersection when objects overlap, with documented data structures and design trade-offs.</p></article>
-<article class="card"><p class="number">03 / DATABASES</p><h3>Scene persistence</h3><p>Use SQLite to save and load scenes and object properties, with validation, safe database operations, and error handling.</p></article>
+<article class="card"><h3><a href="#design">Software design and engineering</a></h3><p>A shared scene-object model and editing controls replace repeated source changes with a live editing workflow.</p></article>
+<article class="card"><h3><a href="#algorithms">Algorithms and data structures</a></h3><p>Ray-based picking identifies the nearest valid object. Stable IDs and group lookups support selection and editing.</p></article>
+<article class="card"><h3><a href="#databases">Databases</a></h3><p>Relational scene storage, parameterized statements, transactions, and validation preserve saved arrangements and active work.</p></article>
 </div>
+</section>
+<section id="demonstration" aria-labelledby="demonstration-title">
+<p class="eyebrow">The workflow in practice</p>
+<h2 id="demonstration-title">Before and after</h2>
+<p class="intro">Compare the original process of arranging shapes through code with the editor's live controls, selection, grouping, and scene persistence.</p>
+<figure class="review-figure">
+<div class="video-frame" data-video="beforeAfter"><div class="video-placeholder"><strong>From the original scene to the editor</strong><p>Before-and-after demonstration · Video to be added</p></div></div>
+<figcaption><h3>From source edits to live scene editing</h3><p>The demonstration compares adding and positioning shapes through source-code changes with creating, manipulating, grouping, and saving objects in the enhanced editor.</p><p class="video-source" data-video-source="beforeAfter" hidden></p></figcaption>
+</figure>
+</section>
+<section id="enhancements" aria-labelledby="enhancements-title">
+<p class="eyebrow">Design decisions and reflection</p>
+<h2 id="enhancements-title">Enhancement narratives</h2>
+<p class="intro">Each narrative explains the problem addressed, the changes implemented, the skills demonstrated, and the learning that came from developing the editor.</p>
+<ul class="narrative-nav" aria-label="Enhancement navigation"><li><a href="#design">Software design</a></li><li><a href="#algorithms">Algorithms</a></li><li><a href="#databases">Databases</a></li></ul>
+<article class="narrative" id="design" aria-labelledby="design-title">
+<div class="section-top"><h3 id="design-title">Software design and engineering</h3><a class="document-link" href="downloads/enhancement-one-software-design.docx" download>Download narrative (Word)</a></div>
+<div class="prose"><h4>Artifact and Purpose</h4>
+<p>I created the original OpenGL desk scene in December 2025 for CS 330, Computational Graphics and Visualization. It is a C++ application that recreates a photograph of my desk using textured geometric shapes, lighting, and a movable camera. The book, cat plush, mug, and pen were positioned through values in the rendering code. Moving the book meant changing those values, rebuilding the project, and running it again to see the result.</p>
+<p>I chose this artifact for my ePortfolio because that workflow gave me a specific problem to solve. I wanted someone using the application to be able to arrange objects while looking at the scene. The enhancement shows how I redesigned part of an existing application to support that workflow.</p>
+<h4>Software Design and Engineering Enhancement</h4>
+<p>I moved editable items into a collection of scene-object records. Each record holds a unique identifier, a shape type, transform values, and appearance information. The ImGui sidebar edits those records, and the renderer reads them to draw the scene. The same controls let me add a box or sphere and edit its position, rotation, and scale. I also moved the six parts of the cat into the collection so I can translate the entire cat or adjust one part independently.</p>
+<h4>Course Outcomes</h4>
+<p>The live editor and shared object model demonstrate Outcome 4 by applying software design techniques to a practical editing problem. The code review, this narrative, and explanatory comments support Outcome 2. Those comments also make the design easier to review and maintain, providing evidence toward Outcome 1.</p>
+<p>For Outcome 5, I bounded transform controls and kept scale values above zero. The database enhancement extends these safeguards by validating saved records before replacing the active scene. The algorithms enhancement adds viewport selection. Together, the three enhancements build on the same editable object model.</p>
+<h4>Reflection</h4>
+<p>Each time I met one of my goals, using the editor showed me another problem I wanted to solve. Once I could move the book with sliders, I wanted to add a shape while the scene was running. I got a sphere to appear, but the sliders still moved the book. That led me to add an Objects list so I could choose which shape the controls would edit.</p>
+<p>Once I could move shapes individually, I wanted to move the cat without repositioning all six parts by hand. Grouping made me figure out how to attach a shape without making it jump. Storing its position as an offset from the group solved that problem. I learned to test each feature by doing something I would actually want to do in the editor. What I tried next often showed me what the editor still needed.</p></div>
+</article>
+<article class="narrative" id="algorithms" aria-labelledby="algorithms-title">
+<div class="section-top"><h3 id="algorithms-title">Algorithms and data structures</h3><a class="document-link" href="downloads/enhancement-two-algorithms.docx" download>Download narrative (Word)</a></div>
+<div class="prose"><p>I created the OpenGL desk scene in December 2025 for CS 330, Computational Graphics and Visualization. This C++ application recreates a photograph of my desk using textured shapes, lighting, and a movable camera. Course-provided mesh and shader utilities retain their attribution. Enhancement One replaced source-code changes and rebuilds with live editing, but selecting objects still required finding their names in the sidebar.</p>
+<p>I selected this artifact because direct selection solves another practical editing problem. With Enhancement Two, I can click an object in the 3D viewport and immediately edit it. This demonstrates geometric reasoning, collection traversal, and data-structure choices through a usable feature.</p>
+<h4>Algorithms and Data Structures Enhancement</h4>
+<p>I implemented ray-based picking using the same view and projection matrices that draw the scene. A viewport click produces points on the near and far clipping planes, which define a world-space ray in either perspective or orthographic mode. The calculation accounts for sidebar and framebuffer coordinates and ignores clicks consumed by the interface.</p>
+<p>For each selectable mesh, I transform the ray into the object&#x27;s local coordinate system and test its bounding box using the slab method, which finds the interval where the ray lies between all three pairs of box faces. The model transform includes the object&#x27;s translation, rotation, scale, and any group-position offset. I compare valid hit positions in world space and retain the nearest one within the camera&#x27;s clipping range. This prevents collection order from determining which overlapping object is selected. Clicking empty space clears selection.</p>
+<p>The scene remains a vector of object records, while selection now stores a stable object ID instead of retaining a vector index. The editor resolves that ID when drawing its controls, so adding objects or changing collection order does not change the selected object&#x27;s identity. During picking, a hash map stores group IDs and positions so each child can look up its parent without repeatedly searching the vector. With average constant-time hash lookups, the picking pass takes expected O(n) time for n records and O(g) temporary space for g groups. Pathological hash collisions can increase the worst-case time to O(n squared). These bounds apply to the picking pass.</p>
+<p>I chose bounding boxes and a linear pass for this small scene because their behavior is straightforward to test. The trade-off is that bounds contain empty space around curved shapes and inside the cup handle, so selection is not pixel-accurate. I also made the cup and pen editable, including their cylinder and torus parts. Viewport clicks select an assembly&#x27;s group, while sidebar rows allow selecting either the group or an individual part.</p>
+<h4>Course Outcomes</h4>
+<p>My initial enhancement plan identified Outcomes 3, 4, and 2. The selection algorithm and evaluation of its accuracy, complexity, and data structures demonstrate Outcome 3. The working feature and verification support Outcome 4. Code comments, the code review, this narrative, and in-editor instructions support Outcome 2 by communicating how selection works and where its limitations remain.</p>
+<p>Positive scale limits and checks for non-finite ray values and noninvertible transforms provide safeguards relevant to Outcome 5. The separate database enhancement extends that validation to saved scene records.</p>
+<h4>Reflection</h4>
+<p>The main challenge was making selection follow the scene as it actually appears. A click begins as a two-dimensional screen position, but an object can be moved, rotated, scaled, or attached to a group. Using the rendering matrices and matching the renderer&#x27;s transform order helped keep the intersection test aligned with the visible object. I checked selection after transform changes and verified that the nearest overlapping object was selected in either collection order.</p>
+<p>Testing also exposed the difference between a visible mesh and an editable object record. The cup and pen initially remained outside the object collection, so picking could not select them. Moving their parts into records made them available to the same editor and selection code. Grouping revealed another usability issue: selecting a whole assembly in the viewport was helpful, but redirecting every sidebar child click to its group prevented individual editing. I separated those behaviors and verified both paths.</p>
+<p>I learned to test selection as a complete editing workflow, including creating objects, moving groups, and editing individual parts. The bounding-box limitation remains, and the desk and back wall remain fixed. The completed selection feature meets my planned goal and provides the selection behavior used by the completed editor alongside scene saving and loading.</p></div>
+</article>
+<article class="narrative" id="databases" aria-labelledby="databases-title">
+<div class="section-top"><h3 id="databases-title">Databases</h3><a class="document-link" href="downloads/enhancement-three-databases.docx" download>Download narrative (Word)</a></div>
+<div class="prose"><p>I created the original OpenGL desk scene in December 2025 for CS 330, Computational Graphics and Visualization. This C++ application recreates a photograph of my desk using textured shapes, lighting, and a movable camera. The earlier capstone enhancements added live object editing, grouping, and direct viewport selection. However, those changes remained in memory and disappeared when the application closed.</p>
+<p>I selected this artifact because saving arrangements addresses a practical limitation of the editor. Being able to move or create objects is less useful if every session starts over. Enhancement Three adds named SQLite saves so an arrangement can be reopened and edited later. This demonstrates database design and integration through a feature that builds directly on the previous enhancements.</p>
+<h4>Database Enhancement</h4>
+<p>The database uses two related tables: scenes stores each save&#x27;s name and identifier, while objects stores its shapes, transforms, appearance references, and group relationships. The combination of scene ID and object ID identifies each saved object. A separate order value preserves the collection&#x27;s original sequence. Groups remain object records, and each attached part references its parent within the same saved scene. This preserves the existing editing model when a scene is restored.</p>
+<p>I integrated the SQLite engine without modifying its supplied source files. Project-specific code is separated into SceneDatabase, which handles SQL and validation, and ScenePersistence, which connects storage to the editor. The sidebar supports creating a named save, loading a selected scene, and confirming an overwrite. Prepared statements bind names and object values separately from SQL commands. A save transaction groups the changes together so a failure rolls back the operation, including any previous records removed during an overwrite.</p>
+<p>Loading first reads records into a temporary collection and checks their identifiers, supported shapes, numeric values, appearance tags, and parent relationships. The editor then converts the validated records into a temporary scene-object collection before replacing the active scene. A failure leaves the current objects intact. The database stores editable objects and groups; the fixed desk and wall, camera, and lighting remain outside this save format.</p>
+<h4>Course Outcomes</h4>
+<p>This enhancement completes my planned SQLite save/load feature and demonstrates Outcome 4 through database integration. Related tables, stable identifiers, parameter binding, and transactions give the editor a persistent storage model. The database work provides evidence for Outcomes 4 and 5, while the picking enhancement supplies the main algorithmic analysis for Outcome 3.</p>
+<p>For Outcome 5, validation treats saved records as potentially invalid and rejects unsupported values before they reach the renderer. Failed loads preserve unsaved work, and transactions protect existing saves. Comments, README files, this narrative, and in-editor instructions support Outcome 2 through technical and user-facing communication. These safeguards protect the supported data model and preserve work; the local database remains unencrypted and relies on operating-system file permissions.</p>
+<h4>Reflection</h4>
+<p>One challenge was deciding what a saved scene needed to contain. Saving positions alone would not restore an arrangement accurately. Object identities, rotations, scales, appearance references, and group membership also needed to survive. Grouping made the relationships especially important: the cat must reopen as an assembly whose parts can still be edited individually. Separating editor objects from plain database records helped make the conversion and validation steps easier to follow and test.</p>
+<p>I tested persistence by saving one scene, adding a sphere, and creating a second save. Loading between them restored the correct object collections. I also confirmed that groups and resized objects survived saving, closing the program, reopening it, and loading again. Canceling a load preserved current edits. For the failure check, I used a separate project copy with an invalid material reference in its database. Loading produced the expected error while the added sphere and moved book stayed in place. This confirmed that the error message corresponded to preserved work.</p>
+<p>Working through SceneDatabase and ScenePersistence helped me distinguish between protecting a saved scene with a transaction and protecting the active scene with temporary collections. Reviewing the code also showed why comments should explain validation, cleanup, and conversion decisions. I added those explanations and revised the README and in-editor guide so the feature is easier to understand and use.</p></div>
+</article>
+</section>
+<section id="code-review" aria-labelledby="review-title">
+<p class="eyebrow">Baseline analysis and enhancement plan</p>
+<h2 id="review-title">Original code review</h2>
+<p class="intro">This review examines the original desk-scene application and the planned improvements before the capstone enhancements. The narratives document the implementation and learning that followed.</p>
+<figure class="review-figure">
+<div class="video-frame" data-video="codeReview"><div class="video-placeholder"><strong>Original code review</strong><p>Code review video · Link to be added</p></div></div>
+<figcaption><p>The original review provides context for the editor's design, selection algorithm, and database enhancement.</p><p class="video-source" data-video-source="codeReview" hidden></p></figcaption>
+</figure>
+</section>
+<section id="downloads" aria-labelledby="downloads-title">
+<p class="eyebrow">Source and supporting documents</p>
+<h2 id="downloads-title">Project files</h2>
+<div class="resource-grid">
+<article class="card"><h3>Original desk scene</h3><p>The C++/OpenGL baseline created for Computational Graphics and Visualization.</p><ul class="resource-links"><li data-resource="originalSource"><span class="pending">Source link to be added</span></li><li data-resource="originalDownload"><span class="pending">Project download to be added</span></li></ul></article>
+<article class="card"><h3>Enhanced scene editor</h3><p>The completed editor, including its build instructions, required assets, and database documentation.</p><ul class="resource-links"><li data-resource="enhancedSource"><span class="pending">Source link to be added</span></li><li data-resource="enhancedDownload"><span class="pending">Project download to be added</span></li></ul></article>
+</div>
+<ul class="download-list" aria-label="Word documents">
+<li><a href="downloads/professional-self-assessment.docx" download>Professional self-assessment</a><small>Word document</small></li>
+<li><a href="downloads/enhancement-one-software-design.docx" download>Software design and engineering narrative</a><small>Word document</small></li>
+<li><a href="downloads/enhancement-two-algorithms.docx" download>Algorithms and data structures narrative</a><small>Word document</small></li>
+<li><a href="downloads/enhancement-three-databases.docx" download>Database narrative</a><small>Word document</small></li>
+</ul>
 </section>
 <section id="coursework" aria-labelledby="coursework-title">
 <p class="eyebrow">Selected academic work</p>
-<h2 id="coursework-title">Coursework</h2>
-<p class="intro">These projects represent areas explored during my computer science program. Additional portfolio materials will be added as they are prepared for public presentation.</p>
+<h2 id="coursework-title">Broader foundations</h2>
+<p class="intro">These projects developed the testing, data-management, and security skills that inform my approach to the capstone.</p>
 <ul class="list">
-<li><strong>CS-405</strong><div><h3><a href="https://github.com/retsbew3/CS-405-Secure-Coding-Portfolio">Secure Coding</a></h3><p>Security policy, coding exercises, and reflection on secure development practices. Public coursework repository.</p></div></li>
-<li><strong>CS-330</strong><div><h3>Computer Graphics and Visualization</h3><p>C++/OpenGL desk scene and the original artifact for my capstone. Source repository currently private.</p></div></li>
-<li><strong>CS-320</strong><div><h3>Software Testing</h3><p>Java model and service validation with JUnit tests for contact, task, and appointment components. Portfolio presentation in preparation.</p></div></li>
-<li><strong>CS-300</strong><div><h3>Data Structures and Algorithms</h3><p>C++ course advising application using a binary search tree for course lookup and ordered traversal. Portfolio presentation in preparation.</p></div></li>
+<li><strong>Security</strong><div><h3><a href="https://github.com/retsbew3/CS-405-Secure-Coding-Portfolio">Secure Coding</a></h3><p>Security policy, coding exercises, and reflection on secure development practices.</p></div></li>
+<li><strong>Testing</strong><div><h3>Software Testing</h3><p>Java model and service validation with JUnit tests for contact, task, and appointment components.</p></div></li>
+<li><strong>Algorithms</strong><div><h3>Course Advising</h3><p>A C++ application using a binary search tree for course lookup and ordered traversal.</p></div></li>
 </ul>
 </section>
 </main>
-<footer><div class="wrap footer-row"><span>Sean Webster · Professional Portfolio</span><a href="https://github.com/retsbew3">GitHub profile</a></div></footer>
+<footer><div class="wrap"><div class="footer-row"><span>Sean Webster · Professional Portfolio</span><a href="https://github.com/retsbew3">GitHub profile</a><a href="#top">Back to top</a></div><p class="acknowledgment">ChatGPT assisted with code changes, troubleshooting, and editorial revision. Course-provided scaffolding and third-party components are acknowledged in the project documentation.</p></div></footer>
 </body>
 </html>
