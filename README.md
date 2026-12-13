@@ -47,7 +47,7 @@ The self-assessment appears first as readable page text. All three enhancement n
 
 ## Final submission
 
-The page remains a draft until the two videos and four project links are supplied. Word downloads are already included. Review your introduction, the AI-assistance acknowledgment, and the narratives in your own voice before submission. Submit the required static course files separately along with the GitHub Pages URL; publishing this page does not submit your assignment.
+The page remains a draft until the two videos and four project links are supplied. Word downloads are already included. Review your introduction and narratives in your own voice before submission. Submit the required static course files separately along with the GitHub Pages URL; publishing this page does not submit your assignment.
 
 Keep code-review material distinct from the final demonstration: the review explains the original code and enhancement plan; the demonstration shows the completed editor.
 
