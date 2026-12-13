@@ -8,10 +8,10 @@ This is a static website. There is no installation or build step. GitHub Pages s
 
 1. Open `portfolio-config.js` on GitHub and choose **Edit** (the pencil).
 2. Paste the public or unlisted video URLs between the quotation marks:
-   - `projectDemo`: a walkthrough of the completed editor (ready for your link).
+   - `projectDemo`: a walkthrough of the completed editor (already linked).
    - `before`: the smiley face demonstration before enhancement (already linked).
    - `after`: the smiley face demonstration after enhancement (already linked).
-   - `codeReview`: your original code review (ready for your link).
+   - `codeReview`: your original code review (already linked).
 3. Fill in the four project links:
    - `originalSource`: a publicly accessible location for the original source.
    - `originalDownload`: your original project ZIP or another public download.
@@ -20,7 +20,7 @@ This is a static website. There is no installation or build step. GitHub Pages s
 4. Commit the changes to `main`. GitHub Pages will update automatically.
 5. Open the published site while signed out and check every video, project link, and Word download.
 
-Keep quotation marks, commas, and braces in place. Leave a value empty to retain its labeled placeholder. An example video setting is `projectDemo: "https://youtu.be/YOUR_VIDEO_ID"`; replace the entire URL with your own. The supplied smiley face before and after links are already configured.
+Keep quotation marks, commas, and braces in place. Leave a value empty to retain its labeled placeholder. An example video setting is `projectDemo: "https://youtu.be/YOUR_VIDEO_ID"`; replace the entire URL with your own. All four supplied video links are configured.
 
 The website supports YouTube, Vimeo, and direct `.mp4`, `.webm`, or `.ogv` video links. Other video-hosting links are presented as watch links. Enable captions on hosted videos where available. Directly hosted videos can use optional WebVTT caption URLs in `captions`. For large videos and project archives, use appropriate external hosting and paste the link here.
 
@@ -50,7 +50,7 @@ The self-assessment appears first as readable page text. All three enhancement n
 
 ## Final submission
 
-The page provides four video slots: the project demo, the smiley face before and after demonstrations (side by side on desktop, stacked on mobile), and the original code review as the final video. The two smiley face videos are linked. The page remains a draft until the project demo, original code review, and four project links are supplied. Word downloads are already included. Review your introduction and narratives in your own voice before submission. Submit the required static course files separately along with the GitHub Pages URL; publishing this page does not submit your assignment.
+The page provides four video slots: the project demo, the smiley face before and after demonstrations (side by side on desktop, stacked on mobile), and the original code review as the final video. All four videos are linked. The four project source/download links still need to be supplied before final submission. Word downloads are already included. Review your introduction and narratives in your own voice before submission. Submit the required static course files separately along with the GitHub Pages URL; publishing this page does not submit your assignment.
 
 Keep code-review material distinct from the demonstrations: the review explains the original code and enhancement plan; the project demo shows the completed editor, and the two smiley face demos compare the editing workflows.
 
