@@ -94,7 +94,7 @@
     if (source) {
       const link = document.createElement("a");
       link.href = url.href;
-      link.textContent = "Open video on its hosting site";
+      link.textContent = "Watch on YouTube";
       source.replaceChildren(link);
       source.hidden = false;
     }
