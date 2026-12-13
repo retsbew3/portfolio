@@ -20,9 +20,9 @@ window.PORTFOLIO_CONFIG = {
     codeReview: ""
   },
   projects: {
-    originalSource: "",
-    originalDownload: "",
-    enhancedSource: "",
-    enhancedDownload: ""
+    originalSource: "https://github.com/retsbew3/CS-499-Capstone/tree/final-submission/Original_CS330_Desk_Scene",
+    originalDownload: "https://github.com/retsbew3/CS-499-Capstone/releases/download/final-submission/Original_CS330_Desk_Scene.zip",
+    enhancedSource: "https://github.com/retsbew3/CS-499-Capstone/tree/final-submission/Enhanced_CS499_Scene_Editor",
+    enhancedDownload: "https://github.com/retsbew3/CS-499-Capstone/releases/download/final-submission/Enhanced_CS499_Scene_Editor.zip"
   }
 };

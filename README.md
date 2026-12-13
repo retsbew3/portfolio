@@ -4,7 +4,7 @@ GitHub Pages: https://retsbew3.github.io/portfolio/
 
 This is a static website. There is no installation or build step. GitHub Pages serves the files from the root of `main`.
 
-## Finish the page
+## Maintain the page
 
 1. Open `portfolio-config.js` on GitHub and choose **Edit** (the pencil).
 2. Paste the public or unlisted video URLs between the quotation marks:
@@ -12,7 +12,7 @@ This is a static website. There is no installation or build step. GitHub Pages s
    - `before`: the smiley face demonstration before enhancement (already linked).
    - `after`: the smiley face demonstration after enhancement (already linked).
    - `codeReview`: your original code review (already linked).
-3. Fill in the four project links:
+3. The four public project links are configured. Update these when publishing a new version:
    - `originalSource`: a publicly accessible location for the original source.
    - `originalDownload`: your original project ZIP or another public download.
    - `enhancedSource`: a publicly accessible location for the enhanced source.
@@ -26,7 +26,7 @@ The website supports YouTube, Vimeo, and direct `.mp4`, `.webm`, or `.ogv` video
 
 Project links can also be relative paths. For example, after adding your original archive to `downloads/original-project.zip`, set `originalDownload` to `"downloads/original-project.zip"`. Relative paths work under the `/portfolio/` GitHub Pages project URL.
 
-An original source repository was private when this page was prepared. Do not treat an owner-only working link as proof that visitors can access it. Supply a public source location or public source archive; the page does not change repository visibility.
+The original and enhanced source folders are publicly available in `retsbew3/CS-499-Capstone` at the `final-submission` tag. Runnable Windows packages are attached to that public release. The page's source/download links are also rendered directly in its HTML so they remain usable without JavaScript.
 
 ## Make small text edits
 
@@ -50,10 +50,10 @@ The self-assessment appears first as readable page text. All three enhancement n
 
 ## Final submission
 
-The page provides four video slots: the project demo, the smiley face before and after demonstrations (side by side on desktop, stacked on mobile), and the original code review as the final video. All four videos are linked. The four project source/download links still need to be supplied before final submission. Word downloads are already included. Review your introduction and narratives in your own voice before submission. Submit the required static course files separately along with the GitHub Pages URL; publishing this page does not submit your assignment.
+The page provides four video slots: the project demo, the smiley face before and after demonstrations (side by side on desktop, stacked on mobile), and the original code review as the final video. All four videos are linked. All four project source/download links are configured. Word downloads are already included. Review your introduction and narratives in your own voice before submission. Submit the required static course files separately along with the GitHub Pages URL; publishing this page does not submit your assignment.
 
 Keep code-review material distinct from the demonstrations: the review explains the original code and enhancement plan; the project demo shows the completed editor, and the two smiley face demos compare the editing workflows.
 
 ## Verification performed during preparation
 
-The preparation checks cover local navigation and download targets, document-text consistency, responsive layout, and video/link configuration behavior. The final video streams and project URLs need checking after they are added.
+The preparation checks cover local navigation and download targets, document-text consistency, responsive layout, and video/link configuration behavior. The public release contains both named Windows ZIPs, and the configured source links refer to the final submission snapshot. Check the published page after future link changes. When changing `portfolio-config.js`, also update the script version query in `index.html` so returning visitors receive the new configuration. Keep the four project-link HTML fallbacks in sync with the configuration.
